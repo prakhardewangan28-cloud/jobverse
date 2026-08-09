@@ -1,0 +1,50 @@
+{
+  "users": [
+    {
+      "_id": "65f1c2b3e4b0c23a4d567890",
+      "name": "Demo Recruiter",
+      "email": "recruiter@jobverse.com",
+      "password": "$2a$10$eE6sH7mH30J6K7143z9x0ePzN.h9T5H7B0D3F5H7B0D3F5H7B0D3F",
+      "role": "recruiter"
+    },
+    {
+      "_id": "65f1c2b3e4b0c23a4d567891",
+      "name": "Demo Job Seeker",
+      "email": "seeker@jobverse.com",
+      "password": "$2a$10$eE6sH7mH30J6K7143z9x0ePzN.h9T5H7B0D3F5H7B0D3F5H7B0D3F",
+      "role": "user"
+    },
+    {
+      "_id": "bf1104f1dabb3d1a5236ace3",
+      "name": "Prakhar Dewangan",
+      "email": "prakhar@example.com",
+      "password": "$2b$10$RTHon7XFaLXpvSQG6dol3OhIUgpUH0tBdS0X6xRbx1CQ7QWUke/QK",
+      "role": "user"
+    }
+  ],
+  "jobs": [
+    {
+      "_id": "65f1c2b3e4b0c23a4d567892",
+      "title": "Senior Full Stack Engineer",
+      "company": "TechVerse Inc",
+      "location": "Remote",
+      "salary": "$140,000 - $170,000",
+      "jobType": "Full-time",
+      "description": "Looking for an experienced Full Stack Developer proficient in React, Node.js, and MongoDB to lead core application development.",
+      "postedBy": "65f1c2b3e4b0c23a4d567890",
+      "createdAt": "2026-08-07T13:55:05.673Z"
+    },
+    {
+      "_id": "65f1c2b3e4b0c23a4d567893",
+      "title": "Frontend React Specialist",
+      "company": "Innovate Labs",
+      "location": "San Francisco, CA",
+      "salary": "$120,000 - $145,000",
+      "jobType": "Full-time",
+      "description": "Build modern, high-performance web applications using React, Tailwind CSS, and state-of-the-art UI architectures.",
+      "postedBy": "65f1c2b3e4b0c23a4d567890",
+      "createdAt": "2026-08-07T13:55:05.674Z"
+    }
+  ],
+  "applications": []
+}
